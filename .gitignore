@@ -1,0 +1,22 @@
+# macOS
+.DS_Store
+
+# Xcode
+build/
+DerivedData/
+*.xcuserstate
+xcuserdata/
+
+# Swift Package Manager
+.build/
+Packages/
+
+# AI tools (local only)
+.opencode/
+.claude/
+.agents/
+.ai/
+prompts/
+skills/
+AGENTS.md
+opencode.json
